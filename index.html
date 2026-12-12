@@ -18,16 +18,15 @@
     <style>
       /* Mobile Modal Scroll & Safe Bottom Padding Fix */
 [role="dialog"],
+[role="dialog"] form,
 .modal,
 .modal-card,
 .modal-content,
 .dialog-card {
   background: var(--surface, #ffffff) !important;
-  border-radius: 1rem !important;
-  max-height: 88dvh !important;
-  overflow-y: auto !important;
-  -webkit-overflow-scrolling: touch !important;
-  padding-bottom: 1.5rem !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
 }
 
 .modal-backdrop,
@@ -35,9 +34,9 @@
 .overlay {
   align-items: flex-start !important;
   overflow-y: auto !important;
-  padding: 1rem 0.75rem 3rem !important;
+  -webkit-overflow-scrolling: touch !important;
+  padding: 1rem 0.75rem 5rem !important;
 }
-
       /* ==========================================================================
          StudySprint Design System — Native CSS3, 60-30-10 Palette, Light & Dark
          ========================================================================== */
