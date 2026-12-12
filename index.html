@@ -16,6 +16,25 @@
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <style>
+      /* Mobile Modal Scroll & Safe Bottom Padding Fix */
+[role="dialog"],
+.modal,
+.modal-card,
+.modal-content,
+.dialog-card {
+  max-height: 88dvh !important;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  padding-bottom: 1.5rem !important;
+}
+
+.modal-backdrop,
+.modal-overlay,
+.overlay {
+  align-items: flex-start !important;
+  overflow-y: auto !important;
+  padding: 1rem 0.75rem 3rem !important;
+}
       /* ==========================================================================
          StudySprint Design System — Native CSS3, 60-30-10 Palette, Light & Dark
          ========================================================================== */
