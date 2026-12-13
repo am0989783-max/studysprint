@@ -4,7 +4,9 @@ StudySprint is a single-file, mobile-first study tracker built for students prep
 
 ## Live Demo & Walkthrough
 - **Live App (GitHub Pages):** https://am0989783-max.github.io/studysprint/
-- **Demo Video (2–3 mins):** `<paste-your-unlisted-youtube-or-google-drive-link>`
+ 
+## Demo Video
+[Watch the StudySprint 2.5-Minute Walkthrough](https://drive.google.com/file/d/13V_rrNB8X34djR02nFo4DA145YH6bPKv/view?usp=drivesdk)
 
 ---
 
